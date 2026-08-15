@@ -1,0 +1,6 @@
+customer_id,name,age,email,salary,department
+201,Alice,25,alice@gmail.com,50000,IT
+202,Bob,30,bob@gmail.com,60000,HR
+203,Charlie,28,charlie@gmail.com,55000,Finance
+204,David,35,david@gmail.com,70000,IT
+205,Emma,26,emma@gmail.com,52000,HR

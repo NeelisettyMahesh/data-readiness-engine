@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+.env
+.streamlit/secrets.toml
+
+output/*.csv
+output/*.json
+output/data_quality.db
+output/runs/
+
+.vscode/
+.idea/

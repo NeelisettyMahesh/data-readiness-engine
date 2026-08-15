@@ -1,0 +1,12 @@
+customer_id,name,age,email,salary,department
+101,Mahesh,21,mahesh@gmail.com,50000,IT
+102,Rahul,-5,rahul@gmail.com,45000,HR
+103,Priya,25,priya@gmail.com,60000,Finance
+104,Arun,,arun@gmail.com,55000,IT
+105,Suresh,150,suresh@gmail,70000,Finance
+105,Suresh,150,suresh@gmail,70000,Finance
+106,Anita,28,,65000,HR
+107,Kiran,30,kiran@gmail.com,,IT
+108,Ravi,22,ravi@gmail.com,48000,IT
+109,John,200,john@gmail.com,90000,Finance
+110,David,27,david@gmail,62000,IT

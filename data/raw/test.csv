@@ -1,0 +1,4 @@
+customer_id,name,age,email,salary,city
+1,A,25,a@gmail.com,30000,Hyderabad
+2,B,30,b@gmail.com,40000,Chennai
+3,C,28,c@gmail.com,35000,Bangalore
