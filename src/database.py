@@ -1,10 +1,15 @@
 import sqlite3
-
+import os
 
 class DatabaseManager:
 
     def __init__(self, db_path="output/data_quality.db"):
         self.db_path = db_path
+
+        directory = os.path.dirname(self.db_path)
+
+        if directory:
+            os.makedirs(directory, exist_ok=True)
 
     def connect(self):
         return sqlite3.connect(self.db_path)
